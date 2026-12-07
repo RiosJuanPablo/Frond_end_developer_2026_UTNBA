@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="/enviar-feedback" method="post" enctype="multipart/form-data">
+  <h1>My feedback form</h1>
+
+  <ul>
+    <li>
+      <label for="nombre">Name:</label>
+      <input type="text" id="nombre" name="nombre" required>
+    </li>
+    <li>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+    </li>
+    <li>
+      <label for="contrasena">Password:</label>
+      <input type="password" id="contrasena" name="contrasena"
+             minlength="8" required>
+    </li>
+
+    <li>
+      <fieldset>
+        <legend>Please check all the emotions that apply to you:</legend>
+
+        <label><input type="checkbox" name="emociones[]" value="angry"> Angry</label>
+        <label><input type="checkbox" name="emociones[]" value="sad"> Sad</label>
+        <label><input type="checkbox" name="emociones[]" value="happy"> Happy</label>
+        <label><input type="checkbox" name="emociones[]" value="ambivalent"> Ambivalent</label>
+      </fieldset>
+    </li>
+
+    <li>
+      <fieldset>
+        <legend>How satisfied were you with our service?</legend>
+
+        <label><input type="radio" name="satisfaccion" value="very-satisfied" required>
+          Very satisfied</label>
+        <label><input type="radio" name="satisfaccion" value="satisfied">
+          Satisfied</label>
+        <label><input type="radio" name="satisfaccion" value="neutral">
+          Didn't care</label>
+        <label><input type="radio" name="satisfaccion" value="dissatisfied">
+          Dissatisfied</label>
+        <label><input type="radio" name="satisfaccion" value="very-dissatisfied">
+          Very dissatisfied</label>
+      </fieldset>
+    </li>
+
+    <li>
+      <label for="comentarios">Further comments:</label>
+      <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea>
+    </li>
+    <li>
+      <label for="foto">Bio photo:</label>
+      <input type="file" id="foto" name="foto" accept="image/*">
+    </li>
+    <li>
+      <label for="ubicacion">Location visited:</label>
+      <select id="ubicacion" name="ubicacion">
+        <option value="">Select location</option>
+        <option value="norte">North</option>
+        <option value="sur">South</option>
+        <option value="centro">Center</option>
+      </select>
+    </li>
+  </ul>
+
+  <button type="submit">Submit</button>
+</form>
+    
+</body>
+</html>
