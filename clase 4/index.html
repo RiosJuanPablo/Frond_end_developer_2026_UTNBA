@@ -91,16 +91,31 @@
 
             <li>
               <label for="comentario">Further Comments:</label>
-              <textarea id="comentario" name="comentario" rows="4" cols="40"></textarea>
+              <textarea id="comentario" name="comentario" rows="3" cols="30"></textarea>
             </li>
 
+            <li>
+              <label for="foto">Bio photo:</label>
+              <input type="file" id="foto" name="foto" >
+            </li>
 
+            <li>
+              <label for="pais">Location visited:</label>
+              <select id="pais" name="ubicacion" >
+                <option value="AR">Argentina</option>
+                <option value="BR">Brasil</option>
+                <option value="CO">Colombia</option>
+                <option value="UY">Uruguay</option>
+                <option value="CL">Chile</option>
+                <option value="0" selected disabled>No seleccionado</option>
+              </select>
+              </li>
+              <li>
 
-
-
-            </ul>            
-                
-        
+                <button type="submit">Submit</button>
+              </li>
+            </ul>
+                    
     </form>
     
 </body>
