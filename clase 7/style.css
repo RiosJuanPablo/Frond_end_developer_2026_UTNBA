@@ -22,7 +22,7 @@ body {
     color: white;
     font-family: "Inter";
     font-size: 1.5rem;
-    font-weight: 400;
+    font-weight: 500;
     display: flex;
     align-items: start;
     width: 768px;
@@ -63,7 +63,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 15px 2px 15px; /* arriba  derecha  abajo  izquierda */
+    padding: 20px 15px 2px 15px; /* arriba  derecha  abajo  izquierda */
     font-family: "Inter", sans-serif;
     font-weight: 300;
     color: white;
@@ -79,6 +79,7 @@ body {
     
 }
 
+
 .caja-hijo1 h5{
     font-weight: 200;
     font-size: 12.8px;
@@ -88,7 +89,7 @@ body {
 .caja-hijo2 {
     display: flex;
     align-items: center;
-    padding: 2px 15px 15px 15px; /* arriba  derecha  abajo  izquierda */
+    padding: 2px 15px 20px 15px; /* arriba  derecha  abajo  izquierda */
   
  
    
