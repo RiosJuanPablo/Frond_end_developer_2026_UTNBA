@@ -18,7 +18,7 @@ body {
   }
 
   .contenedor{
-    border: 1px solid white;
+    
     width: 768px;
     height: 456px;
     display: flex;
@@ -35,7 +35,7 @@ body {
     font-weight: 600;
   }
 
-  .caja-padre{
+  .caja-padre-arriba{
     width: 768px;
     height: 76px;
     border: 1px solid white;
@@ -44,6 +44,35 @@ body {
     justify-content: center;
     padding: 15px;
     font-size: 12px;
+    gap: 5px;
+    border-radius: 10px 10px 0 0;
+    
+  }
+
+  .caja-padre-medio{
+    width: 768px;
+    height: 76px;
+    border: 1px solid white;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+    font-size: 12px;
+    gap: 5px;
+    
+  }
+
+  .caja-padre-abajo{
+    width: 768px;
+    height: 76px;
+    border: 1px solid white;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+    font-size: 12px;
+    gap: 5px;
+     border-radius: 0 0 10px 10px;
     
   }
 
@@ -56,9 +85,32 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 12px;
-    font-weight: 300;
+    font-size: 13px;
+    font-weight: 400;
   
+  }
+  
+  .caja-hijo1 .bi-box-arrow-up-right{
+    font-size: 11px;
+   
+  }
+
+  time{
+    color:#b5b5b5
+  }
+
+
+  .caja-hijo2{
+    display: flex;
+    
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  .caja-hijo2 .bi-box-arrow-up-right{
+    font-size: 15px;
+ 
   }
 
 
