@@ -79,6 +79,9 @@ body {
   a{
     text-decoration: none;
     color: white;
+    display: flex;
+    gap: 4px;
+    align-items: center;
   }
 
   .caja-hijo1{
@@ -91,8 +94,7 @@ body {
   }
   
   .caja-hijo1 .bi-box-arrow-up-right{
-    font-size: 11px;
-   
+    font-size: 10px;
   }
 
   time{
@@ -102,7 +104,6 @@ body {
 
   .caja-hijo2{
     display: flex;
-    
     align-items: center;
     font-size: 16px;
     font-weight: 500;
@@ -110,7 +111,12 @@ body {
 
   .caja-hijo2 .bi-box-arrow-up-right{
     font-size: 15px;
- 
+  }
+
+  a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+
   }
 
 
